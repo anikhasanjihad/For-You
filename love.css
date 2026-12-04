@@ -1,0 +1,12 @@
+#intro{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 45%,#3a0d24,#0b0309 70%);transition:opacity 1s}
+#intro.gone{opacity:0;pointer-events:none}
+#intro button{font:600 20px/1 Georgia,serif;color:#fff;background:#d6336c;border:0;border-radius:99px;padding:18px 34px;cursor:pointer;box-shadow:0 0 40px #d6336c99}
+#note{position:fixed;left:16px;right:16px;bottom:24px;z-index:10;text-align:center;color:#ffe3ec;font:italic 20px/1.5 Georgia,serif;text-shadow:0 0 12px #000,0 0 22px #d6336c;pointer-events:none;min-height:3em}
+.heart{position:fixed;bottom:-30px;z-index:9;color:#ff6b9a;pointer-events:none;animation:up linear forwards}
+@keyframes up{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){.heart{display:none}}
+/* white star glow */
+#portrait{filter:brightness(1.35) contrast(1.15) drop-shadow(0 0 3px #fff) drop-shadow(0 0 9px #bcd4ff)}
+.star{position:fixed;z-index:8;color:#fff;text-shadow:0 0 6px #fff,0 0 14px #bcd4ff;pointer-events:none;animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.05;transform:scale(.6)}50%{opacity:.9;transform:scale(1.1)}}
+@media (prefers-reduced-motion:reduce){.star{animation:none;opacity:.5}}
